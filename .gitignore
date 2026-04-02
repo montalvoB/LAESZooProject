@@ -11,4 +11,7 @@ models/*.pth
 # Dataset images - use gbif_dataset_builder.py to regenerate
 train_model/data/
 
+# Trained model weights
+train_model/*.pth
+
 data/
